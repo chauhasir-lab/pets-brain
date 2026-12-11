@@ -1,2 +1,2 @@
 # pets-brain
-my intelligence and strategy on sotch and trade 
+my intelligence and strategy on stock and trade 
